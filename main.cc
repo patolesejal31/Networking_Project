@@ -555,7 +555,7 @@ void PrintResults(std::vector<Metrics> &results)
 
 int main(int argc, char *argv[])
 {
-    Time::SetResolution(NanoSeconds(1));
+    Time::SetResolution(Time::NS);
 
     std::vector<Metrics> results;
 
